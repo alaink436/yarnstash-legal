@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — YarnStash</title>
+  <title>Privacy Policy: My Yarn Stash</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fef2f2; color: #1a1a2e; line-height: 1.7; }
@@ -26,7 +26,7 @@
 <body>
   <div class="container">
     <h1>Privacy Policy</h1>
-    <p class="subtitle">Last updated: April 2026</p>
+    <p class="subtitle">My Yarn Stash, operated by Alain Kessler. Last updated: May 2026</p>
 
     <div class="lang-toggle">
       <button class="active" onclick="switchLang('en')">English</button>
@@ -36,141 +36,143 @@
     <!-- ENGLISH -->
     <div id="en" class="section active">
       <h2>1. Introduction</h2>
-      <p>YarnStash ("we", "us", "our") operates the YarnStash mobile application. This Privacy Policy explains how we collect, use, and protect your personal information when you use our app.</p>
+      <p>My Yarn Stash ("we", "us", "our") operates the My Yarn Stash mobile application. This Privacy Policy explains how we collect, use, and protect your personal information when you use our app.</p>
 
       <h2>2. Data We Collect</h2>
       <ul>
-        <li><strong>Account data:</strong> Email address and authentication credentials when you create an account.</li>
-        <li><strong>User-generated content:</strong> Items you create (yarn, patterns, projects, needles, etc.), including names, brands, colors, weights, and notes.</li>
-        <li><strong>Photos:</strong> Images you upload (yarn labels, finished projects) are stored securely.</li>
-        <li><strong>Device information:</strong> Push notification tokens for sending reminders.</li>
-        <li><strong>Usage data:</strong> Basic app interaction data to improve the user experience.</li>
+        <li><strong>Account data:</strong> email address and authentication credentials when you create an account.</li>
+        <li><strong>User-generated content:</strong> items you create (yarn, patterns, projects, needles, notions, wishlist), including names, brands, colors, weights and notes.</li>
+        <li><strong>Photos:</strong> images you upload, such as yarn labels and finished projects.</li>
+        <li><strong>Device information:</strong> push notification tokens for reminders you configure.</li>
+        <li><strong>Usage data:</strong> basic app interaction data to improve the experience.</li>
       </ul>
 
       <h2>3. How We Use Your Data</h2>
       <ul>
-        <li>To provide and maintain the app's core functionality (tracking your yarn stash, projects).</li>
-        <li>To send you push notifications and reminders you have configured.</li>
+        <li>To provide and maintain the core functionality (tracking your yarn stash, projects and patterns).</li>
+        <li>To send push notifications and reminders you have configured.</li>
         <li>To process in-app purchases and manage your subscription.</li>
         <li>To improve the app based on aggregated, anonymized usage patterns.</li>
       </ul>
 
-      <h2>4. Data Storage & Security</h2>
-      <p>All data is stored securely on <strong>Supabase</strong> servers in the <strong>European Union (eu-central-1, Frankfurt)</strong>. We use industry-standard encryption for data in transit (TLS/SSL) and at rest. Photos are stored in encrypted cloud storage with row-level security policies ensuring only you can access your data.</p>
+      <h2>4. Data Storage and Security</h2>
+      <p>All data is stored securely on <strong>Supabase</strong> servers in the <strong>European Union (eu-central-1, Frankfurt)</strong>. We use industry-standard encryption for data in transit (TLS/SSL) and at rest. Photos are stored in encrypted cloud storage with row-level security so that only you can access your data.</p>
 
-      <h2>5. On-Device Processing</h2>
-      <p>Our yarn label scanning feature uses <strong>Google ML Kit</strong> for text recognition. All OCR processing happens <strong>entirely on your device</strong> — no images or text are sent to external servers for scanning.</p>
+      <h2>5. Yarn Scanning and AI Processing</h2>
+      <p>The yarn scanner is a Premium feature. When you scan a yarn label or photograph the yarn, the image is processed on our secure backend, not on your device:</p>
+      <ul>
+        <li>The image is sent over an encrypted connection (TLS) to our backend.</li>
+        <li>An AI vision model extracts relevant information, for example brand, fiber content, yardage and color.</li>
+        <li>The image is not used to train models and is not stored permanently. Only the extracted text values are saved to your entry.</li>
+      </ul>
 
       <h2>6. Third-Party Services</h2>
       <ul>
-        <li><strong>Supabase:</strong> Database, authentication, and file storage (EU servers).</li>
-        <li><strong>RevenueCat:</strong> In-app purchase and subscription management.</li>
-        <li><strong>Apple Push Notification Service / Firebase Cloud Messaging:</strong> Push notifications.</li>
-        <li><strong>Google ML Kit:</strong> On-device text recognition (no data leaves your device).</li>
+        <li><strong>Supabase:</strong> database, authentication and file storage on EU servers (Frankfurt).</li>
+        <li><strong>RevenueCat:</strong> in-app purchase and subscription management.</li>
+        <li><strong>AI vision provider:</strong> processes scan images on our behalf to extract yarn information. Images are not retained by us and are not used for advertising.</li>
+        <li><strong>Apple Push Notification service and Firebase Cloud Messaging:</strong> push notifications.</li>
+        <li><strong>Ravelry public API:</strong> read-only access to Ravelry's public pattern and yarn library. No Ravelry account is required.</li>
       </ul>
       <p>We do <strong>not</strong> sell, rent, or share your personal data with advertisers or data brokers.</p>
 
       <h2>7. Data Sharing</h2>
       <ul>
-        <li><strong>Knit groups:</strong> If you join a knit group, items assigned to that group are visible to all members.</li>
-        <li><strong>Legal requirements:</strong> If required by law, regulation, or legal process.</li>
+        <li><strong>Knit groups:</strong> if you join a knit group, items you assign to that group are visible to its members.</li>
+        <li><strong>Legal requirements:</strong> if required by law, regulation, or valid legal process.</li>
       </ul>
 
       <h2>8. Your Rights</h2>
-      <p>Under GDPR and applicable data protection laws, you have the right to:</p>
-      <ul>
-        <li>Access your personal data.</li>
-        <li>Correct inaccurate data.</li>
-        <li>Delete your account and all associated data.</li>
-        <li>Export your data.</li>
-        <li>Withdraw consent for data processing.</li>
-      </ul>
-      <p>To exercise any of these rights, contact us at <a href="mailto:yarnstash@gmail.com">yarnstash@gmail.com</a>.</p>
+      <p>Under GDPR and applicable data protection laws, you have the right to access, correct, export, and delete your personal data, and to withdraw consent. To exercise any of these, contact <a href="mailto:yarnstash@gmail.com">yarnstash@gmail.com</a>.</p>
 
-      <h2>9. Data Retention</h2>
-      <p>We retain your data as long as your account is active. If you delete your account, all personal data is permanently removed within 30 days.</p>
+      <h2>9. Account and Data Deletion</h2>
+      <p>You can delete your account and all associated data at any time inside the app (Settings, Account, Delete Account), or by email. Full instructions and what is deleted or retained are described here: <a href="account-deletion.html">Account and Data Deletion</a>.</p>
 
-      <h2>10. Children's Privacy</h2>
-      <p>YarnStash is not intended for children under 16. We do not knowingly collect data from children under 16.</p>
+      <h2>10. Data Retention</h2>
+      <p>We retain your data as long as your account is active. After you delete your account, all personal data is permanently removed within 30 days, including from backups.</p>
 
-      <h2>11. Changes to This Policy</h2>
-      <p>We may update this Privacy Policy from time to time. We will notify you of significant changes via in-app notification or email.</p>
+      <h2>11. Children's Privacy</h2>
+      <p>My Yarn Stash is not intended for children under 16. We do not knowingly collect data from children under 16.</p>
 
-      <h2>12. Contact</h2>
-      <p>If you have questions about this Privacy Policy, contact us at:<br>
+      <h2>12. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time and will notify you of significant changes via in-app notification or email.</p>
+
+      <h2>13. Contact</h2>
+      <p>Questions about this Privacy Policy:<br>
       <a href="mailto:yarnstash@gmail.com">yarnstash@gmail.com</a></p>
     </div>
 
     <!-- DEUTSCH -->
     <div id="de" class="section">
       <h2>1. Einleitung</h2>
-      <p>YarnStash („wir", „uns", „unser") betreibt die mobile App YarnStash. Diese Datenschutzerklärung erläutert, wie wir Ihre personenbezogenen Daten erheben, verwenden und schützen.</p>
+      <p>My Yarn Stash („wir", „uns", „unser") betreibt die mobile App My Yarn Stash. Diese Datenschutzerklärung erläutert, wie wir Ihre personenbezogenen Daten erheben, verwenden und schützen.</p>
 
       <h2>2. Welche Daten wir erheben</h2>
       <ul>
         <li><strong>Kontodaten:</strong> E-Mail-Adresse und Authentifizierungsdaten bei der Registrierung.</li>
-        <li><strong>Nutzergenerierte Inhalte:</strong> Von Ihnen erstellte Einträge (Garn, Anleitungen, Projekte, Nadeln etc.), einschliesslich Namen, Marken, Farben, Garnstärken und Notizen.</li>
-        <li><strong>Fotos:</strong> Von Ihnen hochgeladene Bilder (Garnetiketten, fertige Projekte) werden sicher gespeichert.</li>
-        <li><strong>Geräteinformationen:</strong> Push-Notification-Tokens zum Versenden von Erinnerungen.</li>
-        <li><strong>Nutzungsdaten:</strong> Grundlegende App-Interaktionsdaten zur Verbesserung der Nutzererfahrung.</li>
+        <li><strong>Nutzergenerierte Inhalte:</strong> von Ihnen erstellte Einträge (Garn, Anleitungen, Projekte, Nadeln, Zubehör, Wunschliste), inklusive Namen, Marken, Farben, Garnstärken und Notizen.</li>
+        <li><strong>Fotos:</strong> von Ihnen hochgeladene Bilder, etwa Garnetiketten und fertige Projekte.</li>
+        <li><strong>Geräteinformationen:</strong> Push-Notification-Tokens für von Ihnen konfigurierte Erinnerungen.</li>
+        <li><strong>Nutzungsdaten:</strong> grundlegende App-Interaktionsdaten zur Verbesserung der App.</li>
       </ul>
 
       <h2>3. Wie wir Ihre Daten verwenden</h2>
       <ul>
-        <li>Zur Bereitstellung der Kernfunktionen (Garnvorrat und Projekte verwalten).</li>
-        <li>Zum Versenden von Push-Benachrichtigungen und konfigurierten Erinnerungen.</li>
+        <li>Zur Bereitstellung der Kernfunktionen (Garnvorrat, Projekte und Anleitungen verwalten).</li>
+        <li>Zum Versenden konfigurierter Push-Benachrichtigungen und Erinnerungen.</li>
         <li>Zur Abwicklung von In-App-Käufen und Verwaltung Ihres Abonnements.</li>
-        <li>Zur Verbesserung der App basierend auf aggregierten, anonymisierten Nutzungsmustern.</li>
+        <li>Zur Verbesserung der App anhand aggregierter, anonymisierter Nutzungsmuster.</li>
       </ul>
 
-      <h2>4. Datenspeicherung & Sicherheit</h2>
-      <p>Alle Daten werden sicher auf <strong>Supabase</strong>-Servern in der <strong>Europäischen Union (eu-central-1, Frankfurt)</strong> gespeichert. Wir verwenden branchenübliche Verschlüsselung für Daten während der Übertragung (TLS/SSL) und im Ruhezustand.</p>
+      <h2>4. Datenspeicherung und Sicherheit</h2>
+      <p>Alle Daten werden sicher auf <strong>Supabase</strong>-Servern in der <strong>Europäischen Union (eu-central-1, Frankfurt)</strong> gespeichert. Wir verwenden branchenübliche Verschlüsselung für Daten während der Übertragung (TLS/SSL) und im Ruhezustand. Fotos liegen in verschlüsseltem Cloud-Speicher mit Row-Level-Security, sodass nur Sie auf Ihre Daten zugreifen.</p>
 
-      <h2>5. Verarbeitung auf dem Gerät</h2>
-      <p>Unsere Label-Scan-Funktion verwendet <strong>Google ML Kit</strong> zur Texterkennung. Die gesamte OCR-Verarbeitung erfolgt <strong>ausschliesslich auf Ihrem Gerät</strong> — keine Bilder oder Texte werden an externe Server gesendet.</p>
+      <h2>5. Garn-Scan und KI-Verarbeitung</h2>
+      <p>Der Garn-Scanner ist eine Premium-Funktion. Wenn Sie ein Garnetikett scannen oder das Garn fotografieren, wird das Bild auf unserem sicheren Server verarbeitet, nicht auf Ihrem Gerät:</p>
+      <ul>
+        <li>Das Bild wird über eine verschlüsselte Verbindung (TLS) an unseren Server gesendet.</li>
+        <li>Ein KI-Modell extrahiert relevante Informationen, etwa Marke, Faserzusammensetzung, Lauflänge und Farbe.</li>
+        <li>Das Bild wird nicht zum Training verwendet und nicht dauerhaft gespeichert. Nur die extrahierten Textwerte werden in Ihrem Eintrag gespeichert.</li>
+      </ul>
 
       <h2>6. Drittanbieter-Dienste</h2>
       <ul>
-        <li><strong>Supabase:</strong> Datenbank, Authentifizierung und Dateispeicher (EU-Server).</li>
+        <li><strong>Supabase:</strong> Datenbank, Authentifizierung und Dateispeicher auf EU-Servern (Frankfurt).</li>
         <li><strong>RevenueCat:</strong> Verwaltung von In-App-Käufen und Abonnements.</li>
-        <li><strong>Apple Push Notification Service / Firebase Cloud Messaging:</strong> Push-Benachrichtigungen.</li>
-        <li><strong>Google ML Kit:</strong> Texterkennung auf dem Gerät (keine Daten verlassen Ihr Gerät).</li>
+        <li><strong>KI-Vision-Anbieter:</strong> verarbeitet Scan-Bilder in unserem Auftrag zur Extraktion der Garn-Informationen. Bilder werden von uns nicht aufbewahrt und nicht für Werbung genutzt.</li>
+        <li><strong>Apple Push Notification Service und Firebase Cloud Messaging:</strong> Push-Benachrichtigungen.</li>
+        <li><strong>Ravelry Public API:</strong> Lesezugriff auf die öffentliche Anleitungs- und Garn-Bibliothek von Ravelry. Kein Ravelry-Konto nötig.</li>
       </ul>
       <p>Wir verkaufen, vermieten oder teilen Ihre Daten <strong>nicht</strong> mit Werbetreibenden oder Datenhändlern.</p>
 
       <h2>7. Datenweitergabe</h2>
       <ul>
-        <li><strong>Strickgruppen:</strong> Wenn Sie einer Strickgruppe beitreten, sind der Gruppe zugewiesene Einträge für alle Mitglieder sichtbar.</li>
-        <li><strong>Gesetzliche Anforderungen:</strong> Wenn dies gesetzlich vorgeschrieben ist.</li>
+        <li><strong>Strickgruppen:</strong> Wenn Sie einer Strickgruppe beitreten, sind der Gruppe zugewiesene Einträge für deren Mitglieder sichtbar.</li>
+        <li><strong>Gesetzliche Anforderungen:</strong> wenn gesetzlich vorgeschrieben oder durch gültiges rechtliches Verfahren.</li>
       </ul>
 
       <h2>8. Ihre Rechte</h2>
-      <p>Gemäss DSGVO haben Sie das Recht auf:</p>
-      <ul>
-        <li>Auskunft über Ihre personenbezogenen Daten.</li>
-        <li>Berichtigung unrichtiger Daten.</li>
-        <li>Löschung Ihres Kontos und aller zugehörigen Daten.</li>
-        <li>Datenexport (Datenübertragbarkeit).</li>
-        <li>Widerruf der Einwilligung zur Datenverarbeitung.</li>
-      </ul>
-      <p>Kontaktieren Sie uns unter <a href="mailto:yarnstash@gmail.com">yarnstash@gmail.com</a>.</p>
+      <p>Gemäss DSGVO haben Sie das Recht auf Auskunft, Berichtigung, Datenexport und Löschung Ihrer personenbezogenen Daten sowie auf Widerruf der Einwilligung. Kontakt: <a href="mailto:yarnstash@gmail.com">yarnstash@gmail.com</a>.</p>
 
-      <h2>9. Datenaufbewahrung</h2>
-      <p>Wir speichern Ihre Daten, solange Ihr Konto aktiv ist. Bei Kontolöschung werden alle personenbezogenen Daten innerhalb von 30 Tagen unwiderruflich gelöscht.</p>
+      <h2>9. Konto- und Datenlöschung</h2>
+      <p>Sie können Ihr Konto und alle zugehörigen Daten jederzeit in der App löschen (Einstellungen, Konto, Konto löschen) oder per E-Mail. Vollständige Anleitung sowie was gelöscht oder aufbewahrt wird: <a href="account-deletion.html">Konto- und Datenlöschung</a>.</p>
 
-      <h2>10. Datenschutz von Kindern</h2>
-      <p>YarnStash ist nicht für Kinder unter 16 Jahren bestimmt. Wir erheben wissentlich keine Daten von Kindern unter 16 Jahren.</p>
+      <h2>10. Datenaufbewahrung</h2>
+      <p>Wir speichern Ihre Daten, solange Ihr Konto aktiv ist. Nach Löschung Ihres Kontos werden alle personenbezogenen Daten innerhalb von 30 Tagen endgültig entfernt, auch aus Backups.</p>
 
-      <h2>11. Änderungen dieser Erklärung</h2>
-      <p>Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren und werden Sie über wesentliche Änderungen per In-App-Benachrichtigung oder E-Mail informieren.</p>
+      <h2>11. Datenschutz von Kindern</h2>
+      <p>My Yarn Stash ist nicht für Kinder unter 16 Jahren bestimmt. Wir erheben wissentlich keine Daten von Kindern unter 16 Jahren.</p>
 
-      <h2>12. Kontakt</h2>
-      <p>Bei Fragen zu dieser Datenschutzerklärung kontaktieren Sie uns unter:<br>
+      <h2>12. Änderungen dieser Erklärung</h2>
+      <p>Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren und informieren Sie über wesentliche Änderungen per In-App-Benachrichtigung oder E-Mail.</p>
+
+      <h2>13. Kontakt</h2>
+      <p>Fragen zu dieser Datenschutzerklärung:<br>
       <a href="mailto:yarnstash@gmail.com">yarnstash@gmail.com</a></p>
     </div>
 
     <footer>
-      <p>&copy; 2026 YarnStash. All rights reserved.</p>
+      <p>&copy; 2026 My Yarn Stash. <a href="terms-of-service.html">Terms of Service</a> | <a href="account-deletion.html">Account Deletion</a></p>
     </footer>
   </div>
 
